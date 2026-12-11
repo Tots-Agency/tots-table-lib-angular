@@ -1,10 +1,11 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { TotsBaseColumnComponent } from '../tots-base-column.component';
 
 @Component({
 	selector: 'tots-link-column',
 	templateUrl: './link-column.component.html',
 	styleUrls: ['./link-column.component.css'],
+	changeDetection: ChangeDetectionStrategy.Eager,
 	standalone: false
 })
 export class LinkColumnComponent extends TotsBaseColumnComponent implements OnInit {

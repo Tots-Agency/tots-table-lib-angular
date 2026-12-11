@@ -1,10 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TotsBaseColumnComponent } from '../tots-base-column.component';
 
 @Component({
   selector: 'tots-icon-button-column',
   templateUrl: './icon-button-column.component.html',
   styleUrls: ['./icon-button-column.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class IconButtonColumnComponent extends TotsBaseColumnComponent {

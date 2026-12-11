@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl, FormGroup, ValidatorFn } from '@angular/forms';
 import { MatFormFieldAppearance } from '@angular/material/form-field';
 import { TotsBaseColumnComponent, TotsTableHelper } from '@tots/table';
@@ -7,6 +7,7 @@ import { TotsBaseColumnComponent, TotsTableHelper } from '@tots/table';
   selector: 'tots-select-column',
   templateUrl: './select-column.component.html',
   styleUrls: ['./select-column.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SelectColumnComponent extends TotsBaseColumnComponent {

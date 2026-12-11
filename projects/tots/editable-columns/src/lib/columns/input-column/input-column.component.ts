@@ -1,4 +1,4 @@
-import { Component, OnDestroy } from '@angular/core';
+import { Component, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl, FormGroup, ValidatorFn } from '@angular/forms';
 import { MatFormFieldAppearance } from '@angular/material/form-field';
 import { TotsBaseColumnComponent, TotsTableHelper } from '@tots/table';
@@ -7,6 +7,7 @@ import { TotsBaseColumnComponent, TotsTableHelper } from '@tots/table';
   selector: 'tots-input-column',
   templateUrl: './input-column.component.html',
   styleUrls: ['./input-column.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class InputColumnComponent extends TotsBaseColumnComponent implements OnDestroy {

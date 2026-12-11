@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TotsBaseColumnComponent, TotsTableHelper } from '@tots/table';
 import moment from 'moment';
 
@@ -6,6 +6,7 @@ import moment from 'moment';
   selector: 'tots-date-column',
   templateUrl: './date-column.component.html',
   styleUrls: ['./date-column.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class DateColumnComponent extends TotsBaseColumnComponent {

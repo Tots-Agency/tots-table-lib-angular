@@ -1,4 +1,4 @@
-import { Component, ComponentRef, Inject, OnDestroy, ViewChild, ViewContainerRef } from '@angular/core';
+import { Component, ComponentRef, Inject, OnDestroy, ViewChild, ViewContainerRef, ChangeDetectionStrategy } from '@angular/core';
 import { TOTS_TABLE_DEFAULT_CONFIG, TotsTableDefaultConfig } from '../../entities/tots-table-default-config';
 import { MatProgressSpinner } from '@angular/material/progress-spinner';
 
@@ -6,6 +6,7 @@ import { MatProgressSpinner } from '@angular/material/progress-spinner';
   selector: 'tots-loading-animation-renderer',
   templateUrl: './loading-animation-renderer.component.html',
   styleUrls: ['./loading-animation-renderer.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class LoadingAnimationRendererComponent implements OnDestroy {

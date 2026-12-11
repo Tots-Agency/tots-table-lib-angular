@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, OnInit, Output, ViewChild } from '@angular/core';
+import { Component, EventEmitter, Input, OnInit, Output, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { TotsListResponse } from '@tots/core';
 import { Observable } from 'rxjs';
 import { TotsActionTable } from '../../entities/tots-action-table';
@@ -10,6 +10,7 @@ import { TotsTableComponent } from '../tots-table/tots-table.component';
   selector: 'tots-table-api',
   templateUrl: './tots-table-api.component.html',
   styleUrls: ['./tots-table-api.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsTableApiComponent implements OnInit {

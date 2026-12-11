@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output, ViewChild } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { FormArray, FormControl, FormGroup } from '@angular/forms';
 import { TotsListResponse } from '@tots/core';
 import { TotsActionTable, TotsColumn, TotsTableComponent, TotsTableConfig } from '@tots/table';
@@ -7,6 +7,7 @@ import { TotsActionTable, TotsColumn, TotsTableComponent, TotsTableConfig } from
   selector: 'tots-table-full-group',
   templateUrl: './tots-table-full-group.component.html',
   styleUrls: ['./tots-table-full-group.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsTableFullGroupComponent {

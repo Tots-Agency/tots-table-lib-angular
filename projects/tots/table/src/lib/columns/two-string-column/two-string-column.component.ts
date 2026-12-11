@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TotsTableHelper } from '../../helpers/tots-table-helper';
 import { TotsBaseColumnComponent } from '../tots-base-column.component';
 
@@ -6,6 +6,7 @@ import { TotsBaseColumnComponent } from '../tots-base-column.component';
   selector: 'tots-two-string-column',
   templateUrl: './two-string-column.component.html',
   styleUrls: ['./two-string-column.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TwoStringColumnComponent extends TotsBaseColumnComponent {

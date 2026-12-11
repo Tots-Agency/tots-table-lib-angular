@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { TotsBaseColumnComponent } from '../tots-base-column.component';
 import { MatCheckboxChange } from '@angular/material/checkbox';
 
@@ -6,6 +6,7 @@ import { MatCheckboxChange } from '@angular/material/checkbox';
 	selector: 'tots-checkbox-column',
 	templateUrl: './checkbox-column.component.html',
 	styleUrls: ['./checkbox-column.component.css'],
+	changeDetection: ChangeDetectionStrategy.Eager,
 	standalone: false
 })
 export class CheckboxColumnComponent extends TotsBaseColumnComponent {

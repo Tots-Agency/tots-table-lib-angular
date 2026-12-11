@@ -1,4 +1,4 @@
-import { ChangeDetectorRef, Component, EventEmitter, Inject, Input, OnInit, Output } from '@angular/core';
+import { ChangeDetectorRef, Component, EventEmitter, Inject, Input, OnInit, Output, ChangeDetectionStrategy } from '@angular/core';
 import { PageEvent } from '@angular/material/paginator';
 import { TotsListResponse } from '@tots/core';
 import { Subject, tap } from 'rxjs';
@@ -11,6 +11,7 @@ import { TOTS_TABLE_DEFAULT_CONFIG, TotsTableDefaultConfig } from '../../entitie
   selector: 'tots-table',
   templateUrl: './tots-table.component.html',
   styleUrls: ['./tots-table.component.scss'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class TotsTableComponent implements OnInit {

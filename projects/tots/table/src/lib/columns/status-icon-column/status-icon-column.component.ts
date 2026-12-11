@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { OptionColumnComponent } from '../option-column/option-column.component';
 import { TotsTableHelper } from '../../helpers/tots-table-helper';
 
@@ -6,6 +6,7 @@ import { TotsTableHelper } from '../../helpers/tots-table-helper';
   selector: 'tots-status-icon-column',
   templateUrl: './status-icon-column.component.html',
   styleUrls: ['./status-icon-column.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class StatusIconColumnComponent extends OptionColumnComponent {

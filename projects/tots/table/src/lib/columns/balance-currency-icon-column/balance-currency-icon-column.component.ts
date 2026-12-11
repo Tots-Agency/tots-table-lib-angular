@@ -1,10 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { BalanceCurrencyColumnComponent } from '../balance-currency-column/balance-currency-column.component';
 
 @Component({
   selector: 'tots-balance-currency-icon-column',
   templateUrl: './balance-currency-icon-column.component.html',
   styleUrls: ['./balance-currency-icon-column.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class BalanceCurrencyIconColumnComponent extends BalanceCurrencyColumnComponent {

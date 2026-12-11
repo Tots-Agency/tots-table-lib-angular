@@ -1,4 +1,4 @@
-import { Component, Input, ViewContainerRef } from '@angular/core';
+import { Component, Input, ViewContainerRef, ChangeDetectionStrategy } from '@angular/core';
 import { Subject } from 'rxjs';
 import { TotsActionTable } from '../../entities/tots-action-table';
 import { TotsColumn } from '../../entities/tots-column';
@@ -7,6 +7,7 @@ import { TotsColumn } from '../../entities/tots-column';
   selector: 'tots-base-print-column',
   templateUrl: './base-print-column.component.html',
   styleUrls: ['./base-print-column.component.css'],
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class BasePrintColumnComponent {

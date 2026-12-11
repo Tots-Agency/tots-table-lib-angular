@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, OnInit } from "@angular/core";
+import { Component, EventEmitter, Input, OnInit, ChangeDetectionStrategy } from "@angular/core";
 import { Subject } from "rxjs";
 import { TotsActionTable } from "../entities/tots-action-table";
 import { TotsColumn } from "../entities/tots-column";
@@ -6,6 +6,7 @@ import { TotsTableHelper } from "../helpers/tots-table-helper";
 
 @Component({
     selector: 'tots-base-column',
+    changeDetection: ChangeDetectionStrategy.Eager,
     template: ''
 })
 export class TotsBaseColumnComponent{
